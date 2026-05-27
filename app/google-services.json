@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "28922522074",
+    "project_id": "leyendapp",
+    "storage_bucket": "leyendapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28922522074:android:b4ee7f9a9c3ac00e0878e3",
+        "android_client_info": {
+          "package_name": "com.leyendapp.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhpN26JBA2ty9mSDPLFJ1Xi83249bJ40c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
